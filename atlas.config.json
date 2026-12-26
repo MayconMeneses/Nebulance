@@ -1,0 +1,31 @@
+{
+  "titulo": { "pt-BR": "Arquitetura: Nebulance", "en": "Architecture: Nebulance" },
+  "grupos": {
+    "jogo": { "nome": { "pt-BR": "Jogo", "en": "Game" }, "cor": "#78b8f0" },
+    "telas": { "nome": { "pt-BR": "Telas", "en": "Screens" }, "cor": "#78b8f0" },
+    "dados": { "nome": { "pt-BR": "Dados", "en": "Data" }, "cor": "#f2ab4b" },
+    "mundos": { "nome": { "pt-BR": "Mundos", "en": "Worlds" }, "cor": "#6fe3b4" },
+    "testes": { "nome": { "pt-BR": "Testes", "en": "Tests" }, "cor": "#e58aa5" },
+    "apoio": { "nome": { "pt-BR": "Ferramentas", "en": "Tools" }, "cor": "#9fb0c4" }
+  },
+  "modulos": [
+    { "nome": { "pt-BR": "Personagens", "en": "Characters" }, "grupo": "jogo", "caminhos": ["game/actors"] },
+    { "nome": { "pt-BR": "Chefes e inimigos", "en": "Bosses and enemies" }, "grupo": "jogo", "caminhos": ["game/bosses", "game/enemies"] },
+    { "nome": "Astralis", "grupo": "jogo", "caminhos": ["game/astralis"] },
+    { "nome": { "pt-BR": "Núcleo", "en": "Core" }, "grupo": "jogo", "caminhos": ["game/core"] },
+    { "nome": { "pt-BR": "Mecânicas do mundo", "en": "World mechanics" }, "grupo": "jogo", "caminhos": ["game/world_mechanics"] },
+    { "nome": "Interface", "grupo": "telas", "caminhos": ["game/ui", "game/settings"] },
+    { "nome": { "pt-BR": "Cenas, câmera e som", "en": "Cutscenes, camera and sound" }, "grupo": "telas", "caminhos": ["game/cutscenes", "game/cameras", "game/audio"] },
+    { "nome": { "pt-BR": "Efeitos e visual", "en": "Effects and looks" }, "grupo": "telas", "caminhos": ["game/vfx", "game/cosmetics"] },
+    { "nome": { "pt-BR": "Progresso e gravação", "en": "Progress and saves" }, "grupo": "dados", "caminhos": ["game/progression", "game/persistence"] },
+    { "nome": { "pt-BR": "Base das fases", "en": "Level base" }, "grupo": "mundos", "caminhos": ["game/levels", "game/levels/common"] },
+    { "nome": "Aerion", "grupo": "mundos", "caminhos": ["game/levels/aerion"] },
+    { "nome": "Aquarys", "grupo": "mundos", "caminhos": ["game/levels/aquarys"] },
+    { "nome": "Cristalia", "grupo": "mundos", "caminhos": ["game/levels/cristalia"] },
+    { "nome": "Mecatron", "grupo": "mundos", "caminhos": ["game/levels/mecatron"] },
+    { "nome": "Sylvara", "grupo": "mundos", "caminhos": ["game/levels/sylvara"] },
+    { "nome": "Umbraxis", "grupo": "mundos", "caminhos": ["game/levels/umbraxis"] },
+    { "nome": { "pt-BR": "Testes", "en": "Tests" }, "grupo": "testes", "caminhos": ["tests"] },
+    { "nome": { "pt-BR": "Ferramentas", "en": "Tools" }, "grupo": "apoio", "caminhos": ["tools"] }
+  ]
+}
